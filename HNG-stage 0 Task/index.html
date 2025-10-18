@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HNG Stage 0 Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <article class="profile-card" data-testid="test-profile-card">
+        <figure class="avatar-container">
+            <img src="https://i.pravatar.cc/1200" alt="User avatar" data-testid="test-user-avatar" class="avatar">
+        </figure>
+        <div class="profile-details">
+            <header>
+                <h2 data-testid="test-user-name">Moses Daniel</h2>
+            </header>
+            <p data-testid="test-user-bio">I'm a passionate web developer and data enthusiat who loves building clean,
+                responsive and accessible web ecperiences</p>
+            <p class="time">Current Time (ms): <span data-testid="test-user-time" id="user-time"></span></p>
+            <nav aria-label="social links" data-testid="test-user-social-links">
+                <ul class="social-links">
+                    <li><a data-testid="test-user-social-twitter" href="https://x.com/iamdancity" target="_blank"
+                            rel="noopener noreferrer">X (Twitter)</a></li>
+                    <li><a data-testid="test-user-social-linkedin" href="https://linkedin.com/in/moses-daniel-776b70381"
+                            target="_blank" rel="noopener noreferrer">Linkedin</a></li>
+                    <li><a data-testid="test-user-social-github" href="https://github.com/dancity629" target="_blank"
+                            rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </nav>
+            <section data-testid="test-user-hobbies">
+                <h3>Hobbies</h3>
+                <ul>
+                    <li>Coding</li>
+                    <li>Reading</li>
+                    <li>Gaming</li>
+                </ul>
+            </section>
+            <section data-testid="test-user-dislikes">
+                <h3>Dislikes</h3>
+                <ul>
+                    <li>Procrastination</li>
+                    <li>Dishonesty</li>
+                    <li>Laggy Internet</li>
+                </ul>
+            </section>
+        </div>
+    </article>
+    <script src="script.js"></script>
+</body>
+
+</html>
